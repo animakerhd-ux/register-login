@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h2>Login</h2>
+    <form id="loginForm" novalidate>
+      <label for="loginUsername">Username or Email:</label>
+      <input type="text" id="loginUsername" placeholder="Enter username or email" autocomplete="username" />
+      <div id="loginUsernameErrors"></div>
+
+      <label for="loginPassword">Password:</label>
+      <div class="password-wrapper">
+        <input type="password" id="loginPassword" placeholder="Enter password" autocomplete="current-password" />
+        <span class="toggle-password" data-target="loginPassword">👁️</span>
+      </div>
+      <div id="loginPasswordErrors"></div>
+
+      <button type="submit">Login</button>
+      <p id="loginSuccessMsg" class="success">Login successful! Redirecting...</p>
+      <p id="loginErrorMsg" class="error"></p>
+    </form>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
